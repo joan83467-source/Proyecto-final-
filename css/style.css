@@ -1,0 +1,185 @@
+/* =============================================================
+   VARIABLES (paleta de colorez frescos: sol,mar,cielo)
+   ============================================================= */
+   :root{
+     /* Base */
+     --color-bg: #0f1352c5;
+     --color-text: #eafffd;
+     --color-muted-text: #f0f5ff;
+     
+     /* Marca */
+     --color-primary: #3948a0;   /*  */
+     --color-accent:  rgb(210, 225, 255);   /*  */
+     --color-warm:    #000000;   /*  */
+     --color-light:   #4b24db;   /* */
+
+     /* Bordes / sombras / overlays */
+     --color-border: #e5e7eb;
+     --color-shadow: rgba(0, 0, 0, 0.06);
+     --overlay-1: rgb(190, 86, 86);
+     --overlay-2: rgb(218, 66, 66);
+     }
+
+     /* =============================================================
+        RESETEO Y TIPOGRAFÍA
+        ============================================================= */
+   *{ box-sizing: border-box }
+   html,body{
+    margin:0; padding:0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    color:var(--color-text); background:var(--color-bg);
+   }
+   a{ color:var(--color-accent); text-decoration:none }
+   a:hover{ text-decoration: underline ; }
+   a:hover {
+      color: #ffffffde;
+   }
+   ul{ padding:0; margin:0; list-style:none }
+   
+
+   /* =============================================================
+      UTILIDADES
+      ============================================================= */
+    .text-center{ text-align:left }
+    .muted{ color:var(--color-muted-text) }
+    .mt-1{ margin-top:1rem }
+    .mb-1{ margin-bottom:1rem }
+    .car-gap{ margin-bottom:1rem }
+    .footer-note{ text-align:left; color:var(--color-muted-text); margin:.8rem 0 1.2rem }
+    .footer-note-2{ text-align:left; color:var(--color-muted-text); margin:1.2rem 0 }
+
+   /* =============================================================
+      LAYOUT
+      ============================================================= */
+.container{ max-width:1100px; margin:0 auto; padding:1rem }
+   
+   /* =============================================================
+      NAV
+      ============================================================= */
+      .nav{
+        background:var(--color-primary);
+        width: 100vw;
+      }
+
+    .inner{
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .menu{
+     display: flex;
+     gap: 1rem;
+     flex-wrap: wrap;   
+    }
+
+ /* =============================================================
+    HERO
+    ============================================================= */
+    .hero{
+    background: var(--color-accent);
+    color: var(--color-bg);
+    padding: 2rem 1rem;
+    text-align: left ;  
+      }
+body
+ {background-image: url("images/menu.webp");
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+            }
+.container {
+   position: relative;
+   width: 100%;
+}
+.fondo {
+   width: 100%;
+   height: auto;
+}
+ .texto {
+   position:absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+
+}
+            .texto-superpuesto h1  {
+color: #f6ffff; 
+background: #1e0285a8;
+font-size: 85px;
+font-weight: 10px;
+position:absolute;
+top: 35%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-shadow: 3px 3px 8px rgb(9, 22, 58);
+display: flex;
+
+
+} 
+
+    .menu-images {
+    width: 100%;
+    height: auto;
+    
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px var(--color-shadow);  
+    
+    }
+/* =============================================================
+   SECCIONES / TARJETAS
+   ============================================================= */
+.section-container{
+ text-align: left;
+ width: 100%;   
+}
+
+.grid{
+display: flex;
+gap: 1rem; 
+  
+}
+
+.card{
+ text-align: center;
+ background: var(--color-light);
+ border: 10px solid var(--color-border);
+ border-radius: 1px;
+ box-shadow: 0 2px 4px var(--color-shadow);
+ overflow: hidden;
+ flex: 1;
+ display: flex;
+ flex-direction: column-reverse;   
+}
+
+.card-img{
+ width: 100%;
+ height: 400px;
+ object-fit: cover;   
+}
+
+.section-list{
+list-style-type: none;
+padding: 0;
+display: flex;
+justify-content: space-around;    
+}
+
+/* =============================================================
+   FOOTER
+   ============================================================= */
+footer{
+border-radius: 5px;
+   margin-top:1rem;
+
+margin-left: 0.5rem;
+margin-right: 1rem;
+border: top  solid var(--color-border);
+color:#e3eeff;
+background:var(--color-light)
+}
+
+.container-cols{
+text-align: left;
+}
